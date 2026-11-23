@@ -1,0 +1,20 @@
+# Alire build & generated configuration directories
+/obj/
+/bin/
+/alire/
+/config/
+
+# Standalone GNAT / GPRbuild artifacts (in case you invoke gnatmake/gprbuild directly)
+*.o
+*.ali
+*.lexch
+b__*
+b~*
+
+# SPARK / GNATprove cache
+gnatprove/
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
