@@ -19,4 +19,8 @@ project Lander_Gnc is
       for Artifacts (".") use ("share");
    end Install;
 
+   package Builder is
+      for Global_Configuration_Pragmas use "gnat.adc";
+   end Builder;
+
 end Lander_Gnc;
