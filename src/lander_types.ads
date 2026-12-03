@@ -51,7 +51,6 @@ package Lander_Types is
             Impact_Vel_X : Velocity_X  := 0.0;
             Leftover_RP1 : RP1_Mass_Kg := 0.0;
             Leftover_LOX : LOX_Mass_Kg := 0.0;
-            
       end case;
    end record;
 
