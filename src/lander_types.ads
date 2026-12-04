@@ -19,15 +19,13 @@ package Lander_Types is
    type Sensor_ID is range 1 .. 3;
    type Propellant_Type is (RP1, LOX);
 
-   --  Tag enum that determines which fields exist inside Flight_Event
    type Event_Kind is
      (Phase_Change,
       Sensor_Fault,
       Low_Propellant,
       Propellant_Depleted,
       Touchdown_Report);
-
-   --  Discriminated (variant) record: Kind acts like a type-safe tag
+      
    type Flight_Event (Kind : Event_Kind := Phase_Change) is record
       Tick : Natural := 0;
       case Kind is

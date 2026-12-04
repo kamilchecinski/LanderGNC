@@ -40,7 +40,7 @@ package body Ring_Buffers is
       Self.Tail              := Next_Index (Self.Tail);
 
       if Self.Item_Count = Capacity then
-         --  Buffer was already full: we just overwrote the oldest element
+         --  Buffer was already full: overwrote the oldest element
          --  at Head, so Head must step forward to the new oldest element
          Self.Head      := Next_Index (Self.Head);
          Self.Overflows := Self.Overflows + 1;

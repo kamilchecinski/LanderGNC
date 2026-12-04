@@ -10,12 +10,10 @@ package body Rocket_Sim is
    Gravity_MPS2   : constant Float := 9.81;
    RCS_Accel_MPS2 : constant Float := 2.5;
 
-   --  Small fixed offsets simulating slight altimeter calibration drift
    type Offset_Array is array (Sensor_ID) of Float;
    Nominal_Offsets : constant Offset_Array :=
      (1 => 0.0, 2 => 0.6, 3 => -0.5);
 
-   --  Internal simulation state
    Current_Alt    : Altitude     := 1_000.0;
    Current_Vel_Y  : Velocity_Y   := -80.0;
    Current_Vel_X  : Velocity_X   := 12.0;
@@ -94,7 +92,7 @@ package body Rocket_Sim is
                Current_LOX := LOX_Mass_Kg (Next_LOX);
             end if;
          else
-            --  At least one propellant tank is dry: zero thrust
+            --  if one propellant tank is dry: zero thrust
             Thrust_N := 0.0;
             Flameout := True;
          end if;
